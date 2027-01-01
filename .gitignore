@@ -1,0 +1,20 @@
+
+# Environnement Python
+.venv/
+__pycache__/
+*.pyc
+
+# Données médicales confidentielles
+dataset/
+*.zip
+
+# Modèles entraînés
+models/
+*.pth
+*.pt
+
+# Résultats générés
+results/
+
+# Configuration locale
+.env
